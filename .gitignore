@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+# not part of the website
+*.txt
+gpt_mcp_server.py
+_*.html
